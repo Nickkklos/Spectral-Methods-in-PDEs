@@ -20,7 +20,7 @@ The essay studies Fourier and Chebyshev pseudospectral methods and compares them
 
 Several scripts follow programs from L. N. Trefethen, *Spectral Methods in MATLAB* (SIAM, 2000), as acknowledged in the essay; the table gives the source of each script. `cheb.m` is Trefethen's routine. The finite-difference and finite-element comparisons, the Neumann problem on the square, the manufactured solutions and the convergence studies were written for the essay.
 
-As stated in the essay, generative AI was used to help with plotting in some scripts. `figure_17.m` was also written with the assistance of a generative AI tool. `key_results.m` was added in October 2026, after the essay, with the assistance of a generative AI tool; it repeats the computations of `figure_19.m`, `figure_20.m` and `figure_21.m` without plotting.
+As stated in the essay, generative AI was used to help with plotting in some scripts. `figure_17.m` was also written with the assistance of a generative AI tool. `key_results.m` was added in October 2026, after the essay, with the assistance of a generative AI tool; it repeats the computations of `figure_19.m`, `figure_20.m` and `figure_21.m` without plotting. The October 2026 changes (this README and its figure, the fixes to `figure_16.m`, `figure_17.m` and `figure_19.m`, and `key_results.m`) were made with the assistance of Claude (Anthropic).
 
 | Script | Essay figure | What it computes | Source |
 | --- | --- | --- | --- |
