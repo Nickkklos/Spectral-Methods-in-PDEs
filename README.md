@@ -16,11 +16,11 @@ The essay studies Fourier and Chebyshev pseudospectral methods and compares them
 
 *Essay Figure 21, produced by `figure_21.m`: maximum error against the Chebyshev order N for Fourier order M = 24 (top) and M = 18 (bottom).*
 
-## Sources and use of AI
+## Sources
 
 Several scripts follow programs from L. N. Trefethen, *Spectral Methods in MATLAB* (SIAM, 2000), as acknowledged in the essay; the table gives the source of each script. `cheb.m` is Trefethen's routine. The finite-difference and finite-element comparisons, the Neumann problem on the square, the manufactured solutions and the convergence studies were written for the essay.
 
-As stated in the essay, generative AI was used to help with plotting in some scripts. `figure_17.m` was also written with the assistance of a generative AI tool. `key_results.m` was added in October 2026, after the essay, with the assistance of a generative AI tool; it repeats the computations of `figure_19.m`, `figure_20.m` and `figure_21.m` without plotting. The October 2026 changes (this README and its figure, the fixes to `figure_16.m`, `figure_17.m` and `figure_19.m`, and `key_results.m`) were made with the assistance of Claude (Anthropic).
+As stated in the essay, generative AI was used to help with plotting in some scripts. It was also used in writing `figure_17.m` and for the post-essay changes: `key_results.m`, this README and its figure, and the fixes to `figure_16.m` and `figure_19.m`.
 
 | Script | Essay figure | What it computes | Source |
 | --- | --- | --- | --- |
@@ -36,13 +36,13 @@ As stated in the essay, generative AI was used to help with plotting in some scr
 | `figure_12.m` | 12 | u'' = e^(4x) with Dirichlet conditions, Chebyshev collocation | Adapted from Program 13; barycentric interpolation replaces polynomial fitting |
 | `figure_13.m` | 13 | Same problem with finite differences | Written for the essay |
 | `figure_16.m` | 16 | Poisson equation on [−1,1]², Chebyshev collocation | Adapted from Program 16; manufactured solution and barycentric plotting added |
-| `figure_17.m` | 17 | Same problem with second-order finite differences | Written with the assistance of a generative AI tool |
+| `figure_17.m` | 17 | Same problem with second-order finite differences | Written for the essay |
 | `figure_18.m` | 18 | u'' = e^(4x) with mixed Dirichlet–Neumann conditions; convergence in N | Problem from Program 33; convergence study written for the essay |
 | `figure_19.m` | 19 | −Δu + u = f on [−1,1]² with Neumann conditions, Chebyshev collocation | Written for the essay |
 | `figure_20.m` | 20 | Same problem with P1 finite elements | Written for the essay |
 | `figure_21.m` | 21 | Poisson equation on the unit disk (Fourier–Chebyshev); convergence in N for M = 18 and 24 | Discretisation follows Program 29; manufactured solution and convergence study written for the essay |
 | `figure_23.m` | 23 | Fourier differentiation via the FFT | Adapted from Program 5 |
-| `key_results.m` | 19–21 | Prints the numbers under Key results | Added after the essay with the assistance of a generative AI tool; same computations as `figure_19.m`, `figure_20.m` and `figure_21.m` |
+| `key_results.m` | 19–21 | Prints the numbers under Key results | Added after the essay; same computations as `figure_19.m`, `figure_20.m` and `figure_21.m` |
 
 ## Running
 
