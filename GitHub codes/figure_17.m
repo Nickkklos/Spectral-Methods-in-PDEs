@@ -1,6 +1,5 @@
 %% 2D Poisson on [-1,1]^2 with homogeneous Dirichlet BC
 % Second-order finite-difference counterpart of figure_16.m (same problem and exact solution).
-% Written with the assistance of a generative AI tool.
 
 N = 128;                 % number of subintervals in each direction
 h = 2/N;
